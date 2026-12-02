@@ -1,5 +1,5 @@
 name: Accessibility SI resource issue
-description: Report or propose a change to instructions, skills, workflows, mappings, references, packaging, scripts, or the AI/SI profile.
+description: SI means Super Intelligence. Report or propose a change to instructions, skills, workflows, mappings, references, packaging, scripts, or the SI profile.
 title: "[Accessibility SI]: "
 labels:
   - "type: accessibility-si"
@@ -20,7 +20,7 @@ body:
     id: version
     attributes:
       label: Collection version and source revision
-      placeholder: 0.2.0; commit SHA if known
+      placeholder: 0.3.0; commit SHA if known
     validations:
       required: true
 
@@ -34,7 +34,7 @@ body:
         - Workflow
         - Shared reference
         - WCAG or Baseline mapping
-        - AI/SI evaluation profile
+        - SI evaluation profile
         - Compatibility schema or template
         - Packaging or integration
         - Script or validation

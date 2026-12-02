@@ -6,6 +6,7 @@ import json
 import shutil
 import subprocess
 from pathlib import Path
+from evaluation_common import load
 ROOT = Path(__file__).resolve().parents[2]
 COLLECTION = ROOT / 'accessibility-si'
 NAMES = ['accessible-web-development', 'web-accessibility-testing', 'accessible-document-creation', 'document-accessibility-testing']
@@ -27,7 +28,7 @@ def ignored(_directory, names):
 
 def write_inventory(output, distribution):
     inventory = {
-        'collection_version': '0.2.0',
+        'collection_version': load('mappings/sources.json')['collection_version'],
         'source_revision': subprocess.run(
             ['git', '-C', str(ROOT), 'rev-parse', 'HEAD'],
             check=True,

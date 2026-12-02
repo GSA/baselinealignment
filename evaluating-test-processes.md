@@ -3,13 +3,15 @@ layout: page
 title: Evaluating a Test Process
 ---
 
+In this document, **SI** means **Super Intelligence**.
+
 ## Purpose
 
 Use the ICT Baseline Alignment Framework to evaluate whether an accessibility test process produces results consistent with the ICT Testing Baseline for selected procedures and samples.
 
 **Framework process evaluation is currently available only against the ICT Testing Baseline for Web.** There are no document Framework test cases or samples for this selection and workflow. Recording results for users' own documents is a separate reporting purpose. See the [reporting tool guidance]({{ '/reporting-guide.html' | relative_url }}).
 
-A test process is the complete set of methods used to reach and report an accessibility finding. It may include manual procedures, automated scanners, browser and developer tools, assistive technologies, format-specific inspection tools, scripts, organizational workflows, decision rules, human judgment, and AI/SI-enabled tools.
+A test process is the complete set of methods used to reach and report an accessibility finding. It may include manual procedures, automated scanners, browser and developer tools, assistive technologies, format-specific inspection tools, scripts, organizational workflows, decision rules, human judgment, and SI-enabled tools.
 
 The evaluation produces evidence about the process as defined and executed in a particular environment. It does not certify the process or its tools, establish that a tested artifact conforms, or demonstrate complete Baseline alignment from a sample score.
 
@@ -136,7 +138,7 @@ The repository's [general evaluation package](https://github.com/GSA/baselineali
 | [Publication and coverage policy](https://github.com/GSA/baselinealignment/blob/main/evaluations/publication-and-coverage.md){: .usa-link .usa-link--external} | Apply safeguards for evidence, review, coverage and public claims. |
 | [Validation status](https://github.com/GSA/baselinealignment/blob/main/evaluations/validation-status.md){: .usa-link .usa-link--external} | Distinguish completed structural work from pending review and execution. |
 
-Expected outcomes are maintained separately under evaluator control. Freeze candidate results before consulting them. The general result schema represents each tool, method or organizational step as a process component and supports manual, automated, hybrid, document and AI/SI-enabled evaluations without making any one approach the default.
+Expected outcomes are maintained separately under evaluator control. Freeze candidate results before consulting them. The general result schema represents each tool, method or organizational step as a process component and supports manual, automated, hybrid, document and SI-enabled evaluations without making any one approach the default.
 
 Always distinguish process coverage, available case coverage and cases actually executed in an evaluation. The general package versions these as related but independent evidence.
 
@@ -147,10 +149,10 @@ The core method stays the same across process types, but the implementation deta
 * **Manual processes:** record tester qualifications, instructions, judgment points, inter-rater review, and assistive technology or keyboard methods.
 * **Automated tools:** record rulesets, configurations, target acquisition, result normalization, and checks the tool cannot perform.
 * **Hybrid processes:** identify which component owns each check, how results are combined, and how conflicts or referrals are resolved.
-* **AI/SI-enabled processes:** record model and agent versions, instructions and supplied context, tool access, human involvement, variability controls, and protection of evaluator expectations.
+* **SI-enabled processes:** record model and agent versions, instructions and supplied context, tool access, human involvement, variability controls, and protection of evaluator expectations.
 * **Document processes:** record the native application, document format, export path, inspection tools, and separate checks of source and delivered formats.
 
-See [Accessibility SI Resources](accessibility-si.html) for AI/SI-tailored instructions, skills, workflows, and structured evaluation resources.
+See [Accessibility SI Resources](accessibility-si.html) for SI-tailored instructions, skills, workflows, and structured evaluation resources.
 
 ## Interpret results responsibly
 

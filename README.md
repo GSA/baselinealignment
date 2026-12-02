@@ -1,5 +1,7 @@
 # ICT Baseline Alignment Framework
 
+In this document, **SI** means **Super Intelligence**.
+
 This repository contains the content and source code for the ICT Baseline Alignment Framework. The Framework helps accessibility testers, test process owners, testing tool developers, and federal agencies evaluate whether their testing methods produce results consistent with the [ICT Testing Baseline for Web](https://ictbaseline.access-board.gov/).
 
 Each test case pairs a web content sample with an expected Baseline result and an explanation. By applying their own procedures or tools to the same samples, users can compare results, identify gaps, and improve consistency across accessibility testing methods.
@@ -41,7 +43,7 @@ Test cases are ordinary Jekyll pages in `testcases/`. The index discovers pages 
 | --- | --- |
 | `index.md` | Framework purpose and introductory alignment guidance. |
 | `testcases.md` | Website test case index and download links. |
-| `evaluating-test-processes.md` | General framework for evaluating manual, automated, hybrid, and AI/SI-enabled test processes. |
+| `evaluating-test-processes.md` | General framework for evaluating manual, automated, hybrid, and SI-enabled test processes. |
 | `reporting-tool.html`, `reporting-guide.md` | Reporting workspace and published user guidance. |
 | `reporting-tool/README.md` | Excluded maintainer notes, verification evidence, and remaining reporting work. |
 | `accessibility-si.md` | Website introduction to the Accessibility SI resources and their relationship to the Framework. |

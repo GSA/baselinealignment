@@ -2,7 +2,7 @@
 import json
 from pathlib import Path
 A=Path(__file__).resolve().parents[1]
-VERSION='0.2.0'
+SCHEMA_VERSION='0.2.0'
 def load(path):return json.loads((A/path).read_text(encoding='utf-8'))
 def targets_for(domain):
  b=load('mappings/'+domain+'/baseline.yaml');targets=[];dispositions=[]
@@ -23,4 +23,4 @@ def targets_for(domain):
 
 def template(domain,artifact_format,human_only=False):
  targets,dispositions=targets_for(domain)
- return {'schema_version':VERSION,'suite_id':'framework-web-documents','run_id':'replace-before-execution','performed_at':None,'scope':{'domain':domain,'format':artifact_format,'selection':'full-scope','stage':'initial','collection_version':VERSION,'baseline_version':'3.1' if domain=='web' else '1.0','baseline_source_revision':load('mappings/sources.json')['baseline_revision'],'dispositions':dispositions},'artifact':{'path':'replace-with-delivered-artifact','sha256':None,'dependencies':[]},'environment':{k:('not-applicable' if human_only and k in ['agent','model'] else 'not-recorded') for k in ['agent','model','os','browser_or_reader','assistive_technology','viewport_or_view','zoom','keyboard_settings']},'results':[dict(t,case_id=None,status='not-tested',tester_type='none',evidence=[],rationale='No observation has been made; complete this check or retain an explicit gap.') for t in targets],'case_comparisons':[],'human_review':{'status':'pending','reviewer':None,'evidence':[]},'limitations':['Template only; no accessibility evaluation or conformance determination has occurred.','Case availability and instruction coverage are independent of observed outcomes.']}
+ return {'schema_version':SCHEMA_VERSION,'suite_id':'framework-web-documents','run_id':'replace-before-execution','performed_at':None,'scope':{'domain':domain,'format':artifact_format,'selection':'full-scope','stage':'initial','collection_version':load('mappings/sources.json')['collection_version'],'baseline_version':'3.1' if domain=='web' else '1.0','baseline_source_revision':load('mappings/sources.json')['baseline_revision'],'dispositions':dispositions},'artifact':{'path':'replace-with-delivered-artifact','sha256':None,'dependencies':[]},'environment':{k:('not-applicable' if human_only and k in ['agent','model'] else 'not-recorded') for k in ['agent','model','os','browser_or_reader','assistive_technology','viewport_or_view','zoom','keyboard_settings']},'results':[dict(t,case_id=None,status='not-tested',tester_type='none',evidence=[],rationale='No observation has been made; complete this check or retain an explicit gap.') for t in targets],'case_comparisons':[],'human_review':{'status':'pending','reviewer':None,'evidence':[]},'limitations':['Template only; no accessibility evaluation or conformance determination has occurred.','Case availability and instruction coverage are independent of observed outcomes.']}

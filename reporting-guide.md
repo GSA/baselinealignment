@@ -3,6 +3,8 @@ layout: page
 title: Using the Baseline Reporting Tool
 ---
 
+In this document, **SI** means **Super Intelligence**.
+
 The [Baseline Reporting Tool]({{ '/reporting-tool.html' | relative_url }}) records testing evidence in your browser and produces JSON, CSV, and standalone HTML reports. It does not run accessibility scanners, inspect your content, or determine conformance automatically.
 
 ## Choose a purpose
@@ -26,9 +28,11 @@ After applying scope, **Add manual rules for selected targets** creates rule def
 
 Download a process profile to reuse the same configuration in another run. Import a profile before recording observations. Each run keeps its own copy; changing a saved profile does not change earlier reports. Imported profiles and reports may contain richer dependency or review details than the basic forms expose. Those details are retained except when an operation explicitly resets per-run data, as described below.
 
-### AI/SI components
+### SI components
 
-Choose **ai-si-tool** in the component editor to open the structured **AI/SI component profile** fields. Complete the required fields before saving the component. You can include AI/SI components alongside manual procedures and other tools, then attribute observations and process determinations to their rules in the usual way.
+The existing identifiers `ai-si-tool`, `ai-si`, and `ai_si_profiles.csv` are retained for format compatibility; they refer to SI components and profiles.
+
+Choose **ai-si-tool** in the component editor to open the structured **SI component profile** fields. Complete the required fields before saving the component. You can include SI components alongside manual procedures and other tools, then attribute observations and process determinations to their rules in the usual way.
 
 Record:
 
@@ -39,11 +43,11 @@ Record:
 - Variability settings, the single-run or repeated-run sampling plan, retry/rerun policies, and output-selection policy. State when a setting is unavailable instead of inventing its value.
 - Original-output retention policy, output file/URL references and optional SHA-256 hashes, and the isolation method, exposure paths, and any input transformations.
 
-The form groups these fields in expandable sections. Text fields are required unless labeled optional. Optional lists use one entry per line. Keep original agent/model outputs separate from reviewer conclusions. Before finalizing an AI/SI component's observed results, add at least one original-output reference or explicitly explain why original outputs are unavailable. An unavailable-output explanation records an evidence gap; it does not turn an incomplete or unperformed test into a pass.
+The form groups these fields in expandable sections. Text fields are required unless labeled optional. Optional lists use one entry per line. Keep original agent/model outputs separate from reviewer conclusions. Before finalizing an SI component's observed results, add at least one original-output reference or explicitly explain why original outputs are unavailable. An unavailable-output explanation records an evidence gap; it does not turn an incomplete or unperformed test into a pass.
 
-Full report JSON retains the AI/SI profile and per-run output references. HTML includes a dedicated **AI/SI component profiles** section, and CSV includes `ai_si_profiles.csv`. Reusable process-profile downloads omit original-output references and per-run missing-output explanations; importing a process profile or starting a new run clears those fields. Configuration and retention policies are preserved. Reopening a complete report preserves its original-output references.
+Full report JSON retains the SI profile and per-run output references. HTML includes a dedicated **SI component profiles** section, and CSV includes `ai_si_profiles.csv`. Reusable process-profile downloads omit original-output references and per-run missing-output explanations; importing a process profile or starting a new run clears those fields. Configuration and retention policies are preserved. Reopening a complete report preserves its original-output references.
 
-The shared reporting format remains **1.0.0**, with AI/SI profile version **1.0.0**. See the [AI/SI component profile schema]({{ '/evaluations/ai-si-profile-schema.json' | relative_url }}) and [synthetic AI/SI evaluation example]({{ '/evaluations/examples/ai-si-process-evaluation.json' | relative_url }}). Earlier unstructured `ai-si-tool` profiles must be completed in the formal structure before import. The separate Accessibility SI 0.2.0 format is not imported directly. Framework process evaluation remains Web-only, and public outcome-bearing sample names still prevent a claim of blinded execution.
+The shared reporting format remains **1.0.0**, with SI profile version **1.0.0**. See the [SI component profile schema]({{ '/evaluations/ai-si-profile-schema.json' | relative_url }}) and [synthetic SI evaluation example]({{ '/evaluations/examples/ai-si-process-evaluation.json' | relative_url }}). Earlier unstructured `ai-si-tool` profiles must be completed in the formal structure before import. The separate Accessibility SI 0.2.0 format is not imported directly. Framework process evaluation remains Web-only, and public outcome-bearing sample names still prevent a claim of blinded execution.
 
 ## Select scope and artifacts
 

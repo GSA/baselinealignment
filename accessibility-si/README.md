@@ -1,13 +1,15 @@
 # Accessibility SI resources
 
-This collection provides portable accessibility instructions, four task-specific skills, references and workflows for creating, remediating and testing web content and non-web documents. It also includes mappings and evaluation resources for assessing testing processes and maintaining the collection. SI means Super Intelligence in this collection.
+In this document, **SI** means **Super Intelligence**.
 
-Version 0.2.0 is a full-scope authored draft. Authored coverage does not establish completed human review, executed testing, proven Baseline alignment or certification. See the collection [validation status](evaluations/validation-status.md) and the general framework [validation status](../evaluations/validation-status.md) for completed checks and remaining work.
+This collection provides portable accessibility instructions, four task-specific skills, references and workflows for creating, remediating and testing web content and non-web documents. It also includes mappings and evaluation resources for assessing testing processes and maintaining the collection.
+
+Version 0.3.0 is a full-scope authored draft. Authored coverage does not establish completed human review, executed testing, proven Baseline alignment or certification. See the collection [validation status](evaluations/validation-status.md) and the general framework [validation status](../evaluations/validation-status.md) for completed checks and remaining work.
 
 ## Choose your path
 
 - **Apply the resources in your environment:** start with [For users](#for-users-apply-the-resources) to choose guidance, load or apply it, and record results.
-- **Evaluate an AI/SI-enabled test process:** begin with the Framework's [general test process evaluation guidance](../evaluating-test-processes.md), then use the [AI/SI-tailored subsection](#evaluate-an-aisi-enabled-test-process-with-the-baseline-alignment-framework) to assess how your process classifies published samples.
+- **Evaluate an SI-enabled test process:** begin with the Framework's [general test process evaluation guidance](../evaluating-test-processes.md), then use the [SI-tailored subsection](#evaluate-an-si-enabled-test-process-with-the-baseline-alignment-framework) to assess how your process classifies published samples.
 - **Maintain or distribute the resources for others:** start with [For maintainers](#for-maintainers-develop-and-publish-the-resources) for source ownership, regeneration, review and release responsibilities.
 
 You may use the resources and maintain a customized distribution. Environment setup is described in [packaging and integration guidance](packaging.md); substantive changes follow the maintenance path.
@@ -31,11 +33,11 @@ Use the guidance directly, supply it as task context, or load it through your to
 4. Follow the workflow for your task and arrange human testing using [Section508.gov guidance](https://www.section508.gov/test/). Verify delivered exports independently of their sources.
 5. Deliver the artifact or findings with the environment, performed checks, observed evidence, unresolved issues and pending human review. Use structured records below when appropriate to your reporting needs.
 
-For tool-specific integration starting points, official documentation links and example task requests, see [starting points for common AI/SI tools](packaging.md#starting-points-for-common-aisi-tools). That guidance explains how to combine instructions, selected skills and workflows in your environment.
+For tool-specific integration starting points, official documentation links and example task requests, see [starting points for common SI tools](packaging.md#starting-points-for-common-si-tools). That guidance explains how to combine instructions, selected skills and workflows in your environment.
 
-### Evaluate an AI/SI-enabled test process with the Baseline Alignment Framework
+### Evaluate an SI-enabled test process with the Baseline Alignment Framework
 
-The Framework's [general test process evaluation guidance](../evaluating-test-processes.md) applies to manual, automated, hybrid and AI/SI-enabled processes. Use this tailored path when AI/SI, agents or model-driven tools are components of the process. It adds controls for supplied instructions and context, model and agent versions, tool access, variability, evaluator-expectation isolation and human review.
+The Framework's [general test process evaluation guidance](../evaluating-test-processes.md) applies to manual, automated, hybrid and SI-enabled processes. Use this tailored path when SI, agents or model-driven tools are components of the process. It adds controls for supplied instructions and context, model and agent versions, tool access, variability, evaluator-expectation isolation and human review.
 
 The evaluation asks whether the defined process produces results consistent with reviewed Framework expectations for selected procedures and samples. It does not certify the tested artifact, process, model or tool, or establish full alignment from a sample score.
 
@@ -46,11 +48,11 @@ The evaluation asks whether the defined process produces results consistent with
 5. **Compare and investigate.** An evaluator uses reviewed expectations to record matched, mismatched or not-compared separately from content findings. Correctly identifying an expected content failure is a matched classification. Investigate discrepancies in the case, mapping, guidance, tool, environment or sample preparation, and retain initial results when rerunning.
 6. **Report the evidence and gaps.** State the cases, procedures, scenarios and environments evaluated, human-review status, unresolved discrepancies and uncovered areas. Missing cases do not make requirements inapplicable. Available cases provide only part of the evidence for a process claiming alignment.
 
-Follow the detailed [Framework evaluation workflow](workflows/validate-against-framework.md), [AI/SI profile](evaluations/ai-si-profile.md) and general [publication and coverage policy](../evaluations/publication-and-coverage.md). Case inventory and source hashes establish availability and identity; they do not establish that cases were executed or expectations reviewed.
+Follow the detailed [Framework evaluation workflow](workflows/validate-against-framework.md), [SI profile](evaluations/ai-si-profile.md) and general [publication and coverage policy](../evaluations/publication-and-coverage.md). Case inventory and source hashes establish availability and identity; they do not establish that cases were executed or expectations reviewed.
 
 ### Optional structured result records
 
-For new evaluations, start with the general [process-neutral result template](../evaluations/result-template.json) and represent each AI/SI component with `type: "ai-si-tool"`. The collection also retains its [version 0.2 compatibility template](evaluations/result-template.json), or can generate a domain/format-specific 0.2 record. Run the examples below from the repository root, the parent of `accessibility-si`, using an available Python 3 interpreter in place of `python`. Template generation uses the standard library and refuses existing output paths; choose paths appropriate to your environment.
+For new evaluations, start with the general [process-neutral result template](../evaluations/result-template.json) and represent each SI component with `type: "ai-si-tool"`. The collection also retains its [version 0.2 compatibility template](evaluations/result-template.json), or can generate a domain/format-specific 0.2 record. Run the examples below from the repository root, the parent of `accessibility-si`, using an available Python 3 interpreter in place of `python`. Template generation uses the standard library and refuses existing output paths; choose paths appropriate to your environment.
 
 ```sh
 python accessibility-si/scripts/create-evaluation.py --domain web --output ../web-results.json
@@ -106,7 +108,7 @@ Run commands below from the repository root with an available Python 3 interpret
    ```
 
 4. Review affected guidance, mappings and format interpretations against authoritative sources. Run relevant evaluations, record evidence and gaps, and complete qualified human review before promoting guidance to reviewed status. Structural checks alone do not establish accessibility or alignment.
-5. Update version and release information as appropriate, then follow [packaging guidance](packaging.md#for-maintainers-build-a-distribution) to prepare a distribution. Preserve applicable licensing and attribution; external standards and product documentation retain their own terms.
+5. Update version and release information as appropriate, then follow [packaging guidance](packaging.md#for-maintainers-build-a-distribution) to prepare a distribution. For public releases, create a collection-specific version tag associated with the reviewed source revision and publish the corresponding distributions, release notes, file inventories, review status and known validation gaps. Preserve applicable licensing and attribution; external standards and product documentation retain their own terms.
 
 When integrating resources into a site or another repository, configure publication and loading explicitly. Excluding files from a site build does not make public source files private or isolate evaluator expectations from tester inputs.
 
@@ -131,7 +133,7 @@ Read [scope and authority](references/scope.md). Sources are pinned in [source p
 | [workflows/](workflows/) | Users follow creation, testing, remediation and process-evaluation steps; maintainers review these procedures. |
 | [mappings/](mappings/) | Integrators trace structured requirements; maintainers update canonical catalogs and provenance. |
 | [../evaluations/](../evaluations/) | General process evaluators use the canonical case inventory, coverage model, schema, template and separately controlled expectations. |
-| [evaluations/](evaluations/) | AI/SI evaluators use the AI/SI profile and retained version 0.2 compatibility schema and template. |
+| [evaluations/](evaluations/) | SI evaluators use the SI profile and retained version 0.2 compatibility schema and template. |
 | [scripts/](scripts/) | Users optionally generate/check records; maintainers regenerate, validate and package resources. |
 
 ## Feedback and contributions

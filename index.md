@@ -3,6 +3,8 @@ layout: page
 title: ICT Testing Baseline Alignment Framework
 ---
 
+In this document, **SI** means **Super Intelligence**.
+
 ## About the Framework
 
 The ICT Baseline Alignment Framework helps accessibility testers, test process owners, testing tool developers, and federal agencies evaluate whether their testing methods produce results consistent with the [ICT Testing Baseline for Web](https://ictbaseline.access-board.gov/){: .usa-link .usa-link--external}.
@@ -25,7 +27,7 @@ The test case index also provides JSON and CSV downloads for spreadsheet, tool, 
 
 ## Evaluate a test process
 
-A test process may combine manual procedures, automated scanners, browser and developer tools, assistive technologies, scripts, organizational decision rules, and AI/SI-enabled tools. The Framework provides a common method for evaluating whether that process classifies selected samples consistently with expected Baseline results.
+A test process may combine manual procedures, automated scanners, browser and developer tools, assistive technologies, scripts, organizational decision rules, and SI-enabled tools. The Framework provides a common method for evaluating whether that process classifies selected samples consistently with expected Baseline results.
 
 The method asks process owners to define and pin the process, select cases and document coverage, keep expected results independent from the test execution, preserve results before comparison, investigate discrepancies, and report evidence and gaps. Matching the available cases is useful evidence, but it is not by itself a certification or a complete claim of Baseline alignment.
 
@@ -35,9 +37,9 @@ See [Evaluating a Test Process](evaluating-test-processes.html) for the general 
 
 ## Accessibility SI resources
 
-The repository also includes portable instructions, task-specific skills, references, mappings, workflows, and evaluation resources for creating, remediating, and testing accessible web content and non-web documents. These resources can support human, automated, hybrid, and AI/SI-enabled work.
+The repository also includes portable instructions, task-specific skills, references, mappings, workflows, and evaluation resources for creating, remediating, and testing accessible web content and non-web documents. These resources can support human, automated, hybrid, and SI-enabled work.
 
-The Accessibility SI collection includes tailored guidance for using AI/SI as part of a testing process and for evaluating that process with Framework cases. It is a full-scope authored draft with documented validation gaps; publication does not establish completed human review, proven Baseline alignment, or certification.
+The Accessibility SI collection includes tailored guidance for using SI as part of a testing process and for evaluating that process with Framework cases. It is a full-scope authored draft with documented validation gaps; publication does not establish completed human review, proven Baseline alignment, or certification.
 
 See [Accessibility SI Resources](accessibility-si.html) to choose resources and understand how they relate to the Framework.
 

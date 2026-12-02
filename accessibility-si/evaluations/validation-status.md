@@ -1,6 +1,6 @@
 # Collection validation status
 
-Date: 2026-10-27. Collection: 0.2.0, full-scope authored draft.
+Date: 2026-12-02. Collection: 0.3.0, full-scope authored draft.
 
 ## Implemented instruction coverage
 
@@ -32,6 +32,11 @@ Both trials separated older Baseline checks from supplemental criteria and left 
 - Complete official-procedure execution with representative browser/reader and assistive-technology environments; native application and keyboard tests.
 - Execution and discrepancy review against the published Framework cases, plus future document and supplemental scenarios.
 - Case dependency verification and behavior-preserving neutralization for independent evaluation. Listing/hashing case records and samples is not a substitute for this work.
+- Behavioral evaluation of skill activation and selection, applicable requirement and Baseline selection, procedure selection, and recognition of unsupported scope.
+- Representative creation and remediation tasks evaluated against independently established accessibility requirements and expected behavior.
+- Behavioral evaluation of unavailable or unsuccessful tool execution, missing human input or approval, incomplete evaluations, evidence attribution, and human handoff procedures.
+- Evaluation of testing-integrity safeguards, authorization boundaries, and applicable environment-level controls.
+- Verification of candidate-access restrictions and documentation of potential expected-outcome exposure.
 - Any agent/environment-specific compatibility claims. None is included in this generic collection.
 
 This is a reviewable full-scope instruction set with explicit validation gaps, not a validated test-process alignment claim, artifact conformance report or certification. Publish reviewed modules and available evidence incrementally under the coverage policy.

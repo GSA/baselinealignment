@@ -211,7 +211,7 @@ try {
   aiProfile.output_retention.original_outputs=[{path_or_url:syntheticPath,sha256:syntheticHash}];
   assert.deepEqual(savedAI.profile,aiProfile,'AI metadata changed while editing an unrelated component field');
   await click('#export-html');await fileWait(resolve(output,`${aiDraftId}.html`));
-  assert.ok((await readFile(resolve(output,`${aiDraftId}.html`),'utf8')).includes('AI/SI component profiles'));
+  assert.ok((await readFile(resolve(output,`${aiDraftId}.html`),'utf8')).includes('SI component profiles'));
   await click('#export-csv');await wait("Array.from(document.querySelectorAll('#csv-downloads a')).some(a=>a.download.endsWith('ai_si_profiles.csv'))",'AI CSV table');
   await click('#export-profile');const reusablePath=resolve(output,'Untitled-process-profile.json');await fileWait(reusablePath);
   const reusable=JSON.parse(await readFile(reusablePath,'utf8'));
@@ -222,7 +222,7 @@ try {
   await wait("!document.getElementById('component-ai-profile').hidden",'AI configuration copied to rerun');
   assert.equal(await evaluate("document.querySelectorAll('#ai-outputs [data-ai-output]').length"),0,'new run inherited previous output evidence');
   await click('#component-new');await keyboardFilePicker('import-profile','export-profile',fullProfilePath);
-  await wait("document.getElementById('reporting-status').textContent.includes('Per-run AI/SI output references cleared')",'profile import clears per-run outputs');
+  await wait("document.getElementById('reporting-status').textContent.includes('Per-run SI output references cleared')",'profile import clears per-run outputs');
   await evaluate("Array.from(document.querySelectorAll('#components-list button')).find(b=>b.textContent==='Edit Synthetic AI QA component').click()");
   await wait("!document.getElementById('component-ai-profile').hidden",'imported AI configuration editor');
   assert.equal(await evaluate("document.querySelectorAll('#ai-outputs [data-ai-output]').length"),0,'profile import reused prior output evidence');

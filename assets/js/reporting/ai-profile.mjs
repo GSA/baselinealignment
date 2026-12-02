@@ -1,4 +1,4 @@
-// UI labels and empty values for the formal schema's AI/SI component profile.
+// UI labels and empty values for the formal schema's SI component profile.
 // Empty values are intentionally invalid until the tester describes the setup.
 export const aiProfileSections = [
   ['model', 'Model', [

@@ -168,7 +168,7 @@ def validate(data, candidate_path=None):
             if component['type'] == 'ai-si-tool' and used:
                 retention = component['profile']['output_retention']
                 require(bool(retention['original_outputs']) or bool(retention['unavailable_reason']),
-                        'AI/SI component ' + component['id'] + ': final observed results need original-output references or an explicit unavailability reason')
+                        'SI component ' + component['id'] + ': final observed results need original-output references or an explicit unavailability reason')
         require(bool(data['process']['rules']) and bool(data['process']['mappings']), 'Finalize a defined process with rule mappings')
         if scope['evaluation_type'] == 'full-process':
             require(active <= set(scope['target_ids']) | disposition_ids,

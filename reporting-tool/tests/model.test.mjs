@@ -139,7 +139,7 @@ test('JavaScript and independent Python validator accept the representative reco
   }
 });
 
-test('formal AI/SI profiles validate independently and inside process/evaluation records', () => {
+test('formal SI profiles validate independently and inside process/evaluation records', () => {
   const standalone=example('ai-si-component-profile');
   assert.deepEqual(schemaErrors(standalone,load('evaluations/ai-si-profile-schema.json'),schema),[]);
   const profile=example('ai-si-process-profile');
@@ -188,7 +188,7 @@ test('AI metadata survives exports and freeze verification; post-freeze instruct
   const frozen=await freezeCandidate(record);assert.deepEqual((await verifyCandidate(frozen.record,frozen.text)).process.components[0].profile,original);
   frozen.record.process.components[0].profile.instructions.task='Changed task';
   await assert.rejects(verifyCandidate(frozen.record,frozen.text),/changed after freeze/);
-  const html=htmlReport(record);assert.ok(html.includes('AI/SI component profiles'));assert.ok(html.includes('Illustrative model'));assert.ok(html.includes('synthetic/agent-run-output.txt'));
+  const html=htmlReport(record);assert.ok(html.includes('SI component profiles'));assert.ok(html.includes('Illustrative model'));assert.ok(html.includes('synthetic/agent-run-output.txt'));
   const ai=csvFiles(record).find(f=>f.name==='ai_si_profiles.csv');assert.ok(ai.text.includes('Fictional model provider'));assert.ok(ai.text.includes('output_selection_policy'));
   record.process.components[0].profile.agent=null;
   assert.ok(htmlReport(record).includes('No orchestration agent — direct model use'));

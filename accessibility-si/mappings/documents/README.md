@@ -1,5 +1,7 @@
 # Document Baseline mappings and coverage
 
+In this document, **SI** means **Super Intelligence**.
+
 This directory contains the canonical, machine-readable [Electronic Documents Baseline 1.0 inventory](baseline.yaml). It accounts for every numbered procedure and retained not-applicable category, connecting official source links, authored checklists, applicable requirements, procedure dispositions and review/evaluation status. Separate format references address Word, Excel, PowerPoint and PDF.
 
 **Using the resources?** Follow the user guidance below to find document skills, readable references and coverage information. **Maintaining the resources?** Follow the maintainer guidance to update canonical mappings and regenerate dependent references. Return to the [collection README](../../README.md) for the complete user and maintainer paths.
@@ -11,7 +13,7 @@ This directory contains the canonical, machine-readable [Electronic Documents Ba
 | Create or remediate a document | [Accessible document creation](../../skills/accessible-document-creation/SKILL.md), including its bundled format references |
 | Test a document | [Document accessibility testing](../../skills/document-accessibility-testing/SKILL.md), including its bundled format references |
 | Trace procedures to requirements and dispositions | The readable [Document Baseline reference](../../references/document-baseline.md); inspect [baseline.yaml](baseline.yaml) when structured mappings are needed |
-| Assess a testing process | The [general Framework evaluation resources](../../../evaluations/README.md), [AI/SI workflow](../../workflows/validate-against-framework.md) and [coverage inventory](../../../evaluations/coverage.md), subject to the document-case gaps below |
+| Assess a testing process | The [general Framework evaluation resources](../../../evaluations/README.md), [SI workflow](../../workflows/validate-against-framework.md) and [coverage inventory](../../../evaluations/coverage.md), subject to the document-case gaps below |
 
 The mapping is a traceability and task-guidance resource. Read the official procedures for complete applicability, test steps, definitions, exceptions and outcomes. A mapped procedure contributes targeted evidence; its presence does not establish full criterion coverage or completed testing. Use [packaging guidance](../../packaging.md) for copying resources and loading them in your environment.
 

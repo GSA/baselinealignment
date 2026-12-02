@@ -2,14 +2,14 @@
   "schema_version": "1.0.0",
   "process": {
     "id": "illustrative-ai-hybrid",
-    "name": "Illustrative AI/SI and manual image process",
+    "name": "Illustrative Super Intelligence (SI) and manual image process",
     "version": "example-1",
     "description": "Fictional scanner plus manual review used only to illustrate this data contract.",
     "owner": "Fictional team",
     "components": [
       {
         "id": "ai-agent",
-        "name": "Illustrative AI agent",
+        "name": "Illustrative SI agent",
         "type": "ai-si-tool",
         "version": "example-1",
         "configuration": "Fictional example configuration.",
@@ -108,7 +108,7 @@
         "id": "ai-image-rule",
         "component_id": "ai-agent",
         "external_id": "AIS-IMG-001",
-        "name": "AI-assisted image observation",
+        "name": "SI-assisted image observation",
         "version": "example-1",
         "source": null
       },

@@ -8,7 +8,7 @@
     "format": "html",
     "selection": "full-scope",
     "stage": "initial",
-    "collection_version": "0.2.0",
+    "collection_version": "0.3.0",
     "baseline_version": "3.1",
     "baseline_source_revision": "082e144ef2219bb66ce530018e1e4fb2534352b2",
     "dispositions": [

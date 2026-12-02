@@ -1,5 +1,7 @@
 # Packaging and integrating the resources
 
+In this document, **SI** means **Super Intelligence**.
+
 Use this guide to select and integrate accessibility resources into your environment, or to prepare and maintain a distribution for others. Start with the [collection README](README.md) for task selection, scope and the user and maintainer paths.
 
 ## Choose how to use the resources
@@ -14,15 +16,34 @@ No particular model, CLI, editor or scanner is required by the core guidance. Us
 
 ## For users: integrate into your environment
 
-1. **Select and identify the resources.** Choose the task guidance using the [collection README](README.md#choose-guidance-for-your-task). Record the collection version and source revision, or the version and source information supplied with a distribution.
+1. **Select and identify the resources.** Choose the task guidance using the [collection README](README.md#choose-guidance-for-your-task). Record the collection version and source revision, or the version and source information supplied with a distribution. Prefer a specific published release or tag when available. If adopting resources from an evolving branch, record the exact commit used. Evaluate relevant changes before adopting an updated version.
 2. **Preserve dependencies.** Keep an individual skill folder intact, including its local references and supplied license. For the complete collection, retain its relative directory layout. If you receive a packaged distribution, retain its file inventory so you can identify the resources used.
 3. **Load or supply the guidance.** Use your tool's supported mechanism, or apply the content directly. Supply the [starter instructions](instructions/accessibility-starter.md) separately where appropriate; add the [development instructions](instructions/accessibility-development.md) for creation or remediation. Loading a skill does not automatically load these instructions.
-4. **Check availability in the actual environment.** Confirm that the intended skill/instructions and linked references are accessible. Document how they are loaded and which browser, native application, automated checks and human checks are available. Verify compatibility claims in that environment.
-5. **Use the relevant workflow and record results.** Distinguish automated ruleset coverage from manual checks and record observed evidence and capability limits. See the [AI/SI-enabled process evaluation guidance](README.md#evaluate-an-aisi-enabled-test-process-with-the-baseline-alignment-framework) if assessing your testing process against Framework cases.
+4. **Check availability in the actual environment.** Confirm that the intended skill/instructions and linked references are accessible. Document how they are loaded and which browser, native application, automated checks and human checks are available. Verify compatibility claims in that environment. Use representative tasks to verify that the agent selects appropriate skills, retrieves relevant references, recognizes unsupported scope, and follows the intended guidance. Resource availability or an agent's assertion that a skill was loaded does not establish effective use.
+5. **Use the relevant workflow and record results.** Distinguish automated ruleset coverage from manual checks and record observed evidence and capability limits. See the [SI-enabled process evaluation guidance](README.md#evaluate-an-si-enabled-test-process-with-the-baseline-alignment-framework) if assessing your testing process against Framework cases.
 
 Keep environment-specific configuration and installation paths in a separate integration layer. When running independent assessments, control evaluator expectations separately from candidate inputs; copying the complete collection into a candidate workspace may expose answers. See the [Framework evaluation workflow](workflows/validate-against-framework.md).
 
-### Starting points for common AI/SI tools
+## Configure permissions and oversight
+
+Introducing SI tools into an existing development or testing process may require additional security controls, review procedures, and documentation. Evaluate these needs based on the tool's capabilities, information access, execution environment, and associated risks.
+
+Persistent instructions and skills communicate expected agent behavior but are not substitutes for technically enforced permissions and security controls.
+
+When configuring an SI environment:
+
+- Review the provenance, trustworthiness, and approval status of tools, plugins, services and their publishers.
+- Use appropriately scoped identities, credentials, and least-privilege permissions.
+- Restrict unauthorized modification of testing rules, testing configurations, continuous integration files, persistent instructions, and skill definitions.
+- Use repository protections, permissions, and review requirements to prevent agents from bypassing required approvals or independently approving their own changes.
+- Require appropriate authorization for destructive actions, production changes, and actions that share sensitive information.
+- Configure logging sufficient to support accountability, investigation, and review while protecting sensitive information.
+- When using hooks or other action-triggered controls, verify that they address the intended actions, including alternative ways an agent may perform the same action.
+- When evaluating a process independently of expected outcomes, restrict access to evaluator information and verify the effectiveness of those restrictions.
+
+Document the controls and their known limitations. Verify that they operate as intended before relying on the configured environment. Reevaluate relevant controls when tools, permissions, models, or integrations change.
+
+## Starting points for common SI tools
 
 Combine the resources according to the task rather than loading the entire collection into every interaction:
 
@@ -58,7 +79,7 @@ If skills are installed separately, invoke them through the tool's supported mec
 ### Other example tasks
 
 - **Test an existing PDF:** apply the starter instructions, use document-accessibility-testing and follow guided manual testing. Specify the PDF, available native application and assistive technologies; record checks that require capabilities or human review unavailable in the environment.
-- **Evaluate an AI/SI-enabled testing process:** apply the starter instructions, use the relevant testing skill and follow the Framework evaluation workflow. Define the environment and cases; keep evaluator expectations outside candidate inputs and compare results only after freezing candidate output. See the [process evaluation guidance](README.md#evaluate-an-aisi-enabled-test-process-with-the-baseline-alignment-framework).
+- **Evaluate an SI-enabled testing process:** apply the starter instructions, use the relevant testing skill and follow the Framework evaluation workflow. Define the environment and cases; keep evaluator expectations outside candidate inputs and compare results only after freezing candidate output. See the [process evaluation guidance](README.md#evaluate-an-si-enabled-test-process-with-the-baseline-alignment-framework).
 - **Work in a chat interface without repository access:** provide selected instructions, skill contents, required references and the workflow through supported attachments or task context. Include the artifact or an accessible means of inspecting it, identify source versions and confirm which files the tool can read. Task context does not itself install a reusable skill or provide native application, browser or assistive-technology capabilities.
 
 ## For maintainers: build a distribution
@@ -83,6 +104,8 @@ The complete distribution preserves the repository-relative layout used by the c
 
 Content hashes identify the distributed files. Successful packaging does not demonstrate human review, accessibility results, Baseline alignment or compatibility with a recipient's environment.
 
+For an official public release, build distributions from a clean checkout of the identified release revision. Verify that the collection version, release tag, source commit, distributed files, and published inventory are consistent. Include applicable review and validation status with the distributed resources.
+
 ## For maintainers: customize and update
 
 ### Maintain canonical sources
@@ -103,6 +126,17 @@ Follow the [collection maintenance procedure](README.md#change-and-validate-the-
 
 ## Review and release information
 
-The current collection version is 0.2.0. For a published distribution, identify its version, source revision, local changes and review date/status. Preserve applicable licensing and attribution, check local references, and include content hashes so recipients can identify the files used. External standards and product documentation retain their own terms; links do not transfer ownership or imply endorsement.
+The current collection version is 0.3.0. For public distribution, publish identifiable, tagged releases of the Accessibility SI collection rather than requiring recipients to depend on changing branch contents. Identify the corresponding full source commit and preserve earlier releases for reproducibility. For a published distribution, identify its version, source revision, local changes and review date/status. Include release notes identifying substantive changes, supported scope, available validation evidence, and known limitations. Preserve applicable licensing and attribution, check local references, and include content hashes so recipients can identify the files used. External standards and product documentation retain their own terms; links do not transfer ownership or imply endorsement.
+
+Use collection-specific tags such as `accessibility-si-v0.3.0` to distinguish collection releases from other Framework components. This is an illustrative future tag, not an existing release. Continue using 0.x versions during initial development and evaluation. A version number, including 1.0.0, does not itself establish verified accessibility performance or complete Baseline alignment.
 
 Before describing guidance as reviewed or validated, complete the corresponding human review and evaluations and document their scope and gaps under the general framework's [publication and coverage policy](../evaluations/publication-and-coverage.md). Include known limitations and available evidence with release information. See the collection [validation status](evaluations/validation-status.md) and general framework [validation status](../evaluations/validation-status.md) for recorded checks and remaining work; those records do not establish compatibility or accessibility results in a recipient's environment.
+
+### Version 0.3.0 changes
+
+- Clarify skill and procedure selection, unsupported scope, unavailable tools and human input, authorization, testing integrity, and human handoffs.
+- Distinguish evidence sources, self-evaluation, and independent verification; expand behavioral evaluation and release guidance.
+- Define SI as Super Intelligence, state its synonymous use with AI in agent guidance, and use SI consistently in documentation and reporting labels.
+- Refresh bundled scope references from the canonical source. Distribution inventories and new compatibility records identify collection 0.3.0; the retained result schema remains 0.2.0 and accepts records from collections 0.2.0 and 0.3.0. Shared reporting and SI-profile formats remain 1.0.0.
+
+Version 0.3.0 remains a full-scope authored draft. Structural validation does not establish behavioral effectiveness, completed human accessibility review, conformance, or Baseline alignment; see the [validation status](evaluations/validation-status.md) for outstanding work.

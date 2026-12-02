@@ -1,6 +1,8 @@
 # Test process evaluation resources
 
-This directory contains the process-neutral evaluation framework for the ICT Baseline Alignment Framework. Use it to evaluate a complete test process or a clearly scoped tool, component or subprocess composed of manual procedures, automated tools, assistive technologies, scripts, organizational decision rules, human review, AI/SI-enabled tools or any combination of these.
+In this document, **SI** means **Super Intelligence**.
+
+This directory contains the process-neutral evaluation framework for the ICT Baseline Alignment Framework. Use it to evaluate a complete test process or a clearly scoped tool, component or subprocess composed of manual procedures, automated tools, assistive technologies, scripts, organizational decision rules, human review, SI-enabled tools or any combination of these.
 
 Start with the site's [Evaluating a Test Process](../evaluating-test-processes.md) guidance. These files provide the versioned corpus, coverage information, structured records and evaluator controls that support that method.
 
@@ -15,7 +17,7 @@ Start with the site's [Evaluating a Test Process](../evaluating-test-processes.m
 | [result-template.json](result-template.json) | Process-neutral starting record for an evaluation run. |
 | [results-schema.json](results-schema.json) | JSON Schema for the general result format. |
 | [process-profile-schema.json](process-profile-schema.json) | Reusable component/rule/mapping profile shared with run snapshots. |
-| [ai-si-profile-schema.json](ai-si-profile-schema.json) | Formal AI/SI component profile required for `ai-si-tool`, shared by result and reusable process records. |
+| [ai-si-profile-schema.json](ai-si-profile-schema.json) | Formal SI component profile required for `ai-si-tool`, shared by result and reusable process records. |
 | [templates/artifact-report.json](templates/artifact-report.json) | Draft results for users' own artifacts, without Framework comparisons. |
 | [examples/](examples/) | Synthetic profile, candidate, process-evaluation, and artifact-report records. |
 | [publication-and-coverage.md](publication-and-coverage.md) | Defines evidence and publication safeguards. |
@@ -43,15 +45,15 @@ The general schema records:
 - Framework comparisons kept separate from accessibility findings.
 - Human review, limitations and uncovered areas.
 
-Component types include manual procedures, automated tools, browser tools, assistive technologies, scripts, AI/SI tools, human review and organizational subprocesses. Process-specific profiles may require additional fields without changing the core comparison model.
+Component types include manual procedures, automated tools, browser tools, assistive technologies, scripts, SI tools, human review and organizational subprocesses. Process-specific profiles may require additional fields without changing the core comparison model.
 
 ## Process-specific profiles
 
-The Accessibility SI collection supplies an [AI/SI evaluation profile](../accessibility-si/evaluations/ai-si-profile.md) and retains its 0.2 structured result format for compatibility. The profile adds model and agent versions, supplied instructions and context, tool access, permissions, variability controls, evaluator-expectation isolation and original-output retention.
+The Accessibility SI collection supplies an [SI evaluation profile](../accessibility-si/evaluations/ai-si-profile.md) and retains its 0.2 structured result format for compatibility. The profile adds model and agent versions, supplied instructions and context, tool access, permissions, variability controls, evaluator-expectation isolation and original-output retention.
 
 The reporting tool supports manual, automated, and hybrid profiles. Document artifact reporting does not use the Web case manifest or Framework comparisons. See the [published user guide](../reporting-guide.md) and [maintainer README](../reporting-tool/README.md).
 
-The [AI/SI examples](examples/ai-si-process-profile.json) include a reusable configuration, a [standalone component profile](examples/ai-si-component-profile.json), [frozen candidate](examples/ai-si-process-candidate.json), and [evaluator record](examples/ai-si-process-evaluation.json). All are synthetic; no accessibility execution is asserted.
+The [SI examples](examples/ai-si-process-profile.json) include a reusable configuration, a [standalone component profile](examples/ai-si-component-profile.json), [frozen candidate](examples/ai-si-process-candidate.json), and [evaluator record](examples/ai-si-process-evaluation.json). All are synthetic; no accessibility execution is asserted.
 
 ## Evaluator control
 

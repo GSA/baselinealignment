@@ -243,9 +243,9 @@ function aiProfileEditor(component) {
   const profile = typed ? stored : emptyAIProfile();
   aiEditingProfile = clone(profile);
   const box = el('fieldset', null, {id:'component-ai-profile',class:'usa-fieldset'});
-  box.append(el('legend','AI/SI component profile',{class:'usa-legend'}));
+  box.append(el('legend','Super Intelligence (SI) component profile',{class:'usa-legend'}));
   box.append(el('p','Describe the configuration actually used. Text fields are required unless labeled optional. If an instruction layer or setting is not used or unavailable, state that explicitly with its basis. Use controlled references or redacted descriptions instead of secrets.'));
-  if (stored && !typed) box.append(el('p','The existing custom profile is retained for other component types. Saving as AI/SI replaces it with the structured fields below.',{class:'usa-hint'}));
+  if (stored && !typed) box.append(el('p','The existing custom profile is retained for other component types. Saving as SI replaces it with the structured fields below.',{class:'usa-hint'}));
   const direct = el('input',null,{id:'ai-direct-model',type:'checkbox',class:'usa-checkbox__input'});
   direct.checked = !!typed && profile.agent === null;
   const directWrap = el('div',null,{class:'usa-checkbox'});
@@ -272,7 +272,7 @@ function aiProfileEditor(component) {
     }
     details.append(grid);
     if (group === 'output_retention') {
-      details.append(el('p','Retain original agent/model outputs separately from reviewer conclusions. Final observed AI/SI results require an original-output reference or an explicit reason why outputs are unavailable. Hashes are optional. No files are fetched or uploaded.'));
+      details.append(el('p','Retain original agent/model outputs separately from reviewer conclusions. Final observed SI results require an original-output reference or an explicit reason why outputs are unavailable. Hashes are optional. No files are fetched or uploaded.'));
       const outputs = el('div',null,{id:'ai-outputs'}); details.append(outputs);
       for (const output of profile.output_retention.original_outputs) addAIOutput(outputs,output);
       const add = el('button','Add original-output reference',{id:'ai-add-output',type:'button',class:'usa-button usa-button--outline'});
@@ -289,7 +289,7 @@ function aiProfileEditor(component) {
     const active = value('component-type') === 'ai-si-tool';
     const wasHidden = box.hidden;
     box.hidden = !active; box.disabled = !active; toggleAgent();
-    if (active && wasHidden) announce('AI/SI profile fields are available below the component type. Required text fields must be completed before saving.');
+    if (active && wasHidden) announce('SI profile fields are available below the component type. Required text fields must be completed before saving.');
   };
   direct.addEventListener('input',toggleAgent);
   $('component-type').addEventListener('input',toggle);
@@ -574,8 +574,8 @@ action('import-profile','change', async () => {
     const profile = JSON.parse(await readFile($('import-profile')));
     const errors = schemaErrors(profile,profileSchema,schema); if (errors.length) return showErrors(errors);
     errors.push(...profileErrors(profile.process,catalog)); if (errors.length) return showErrors(errors);
-    if (!window.confirm('Replace this run’s process definition with the imported profile? Per-run AI/SI output references will be cleared; configuration and retention policies will be kept.')) return;
-    current.process = reusableProcess(profile.process); render(); changed(); announce('Process profile copied into this run. Per-run AI/SI output references cleared.');
+    if (!window.confirm('Replace this run’s process definition with the imported profile? Per-run SI output references will be cleared; configuration and retention policies will be kept.')) return;
+    current.process = reusableProcess(profile.process); render(); changed(); announce('Process profile copied into this run. Per-run SI output references cleared.');
   } finally { $('import-profile').value = ''; }
 });
 action('select-baseline','click', () => {

@@ -3,19 +3,21 @@ layout: page
 title: Accessibility SI Resources
 ---
 
+In this document, **SI** means **Super Intelligence**.
+
 ## About the collection
 
-The Accessibility SI collection provides portable instructions, task-specific skills, references, workflows, mappings, and evaluation resources for creating, remediating, and testing accessible web content and non-web documents. In this collection, **SI means Super Intelligence**.
+The Accessibility SI collection provides portable instructions, task-specific skills, references, workflows, mappings, and evaluation resources for creating, remediating, and testing accessible web content and non-web documents.
 
 The resources can be read and applied directly, supplied as task context, or loaded through a tool's supported instruction or skill mechanism. No particular agent, editor, operating system, or installation method is required.
 
-Version 0.2.0 is a full-scope authored draft. Authored coverage does not establish completed human review, executed testing, proven Baseline alignment, artifact conformance, or certification. Consult the collection's [validation status](https://github.com/GSA/baselinealignment/blob/main/accessibility-si/evaluations/validation-status.md){: .usa-link .usa-link--external} and the general framework's [validation status](https://github.com/GSA/baselinealignment/blob/main/evaluations/validation-status.md){: .usa-link .usa-link--external} for completed checks and remaining work.
+Version 0.3.0 is a full-scope authored draft. Authored coverage does not establish completed human review, executed testing, proven Baseline alignment, artifact conformance, or certification. Consult the collection's [validation status](https://github.com/GSA/baselinealignment/blob/main/accessibility-si/evaluations/validation-status.md){: .usa-link .usa-link--external} and the general framework's [validation status](https://github.com/GSA/baselinealignment/blob/main/evaluations/validation-status.md){: .usa-link .usa-link--external} for completed checks and remaining work.
 
 ## Relationship to the Baseline Alignment Framework
 
-The Baseline Alignment Framework provides test cases with samples and expected results for specific Baseline procedures. The Accessibility SI collection provides guidance and process components that can be used to perform accessibility work and evaluate an AI/SI-enabled test process against selected Framework cases.
+The Baseline Alignment Framework provides test cases with samples and expected results for specific Baseline procedures. The Accessibility SI collection provides guidance and process components that can be used to perform accessibility work and evaluate an SI-enabled test process against selected Framework cases.
 
-The general [Evaluating a Test Process](evaluating-test-processes.html) method and [repository-level evaluation package](https://github.com/GSA/baselinealignment/tree/main/evaluations){: .usa-link .usa-link--external} apply to any combination of manual procedures, tools, assistive technologies, scripts, organizational subprocesses, and AI/SI capabilities. The collection adds an [AI/SI profile](https://github.com/GSA/baselinealignment/blob/main/accessibility-si/evaluations/ai-si-profile.md){: .usa-link .usa-link--external} covering models and instructions, tool capabilities and permissions, expected-result isolation, variability, original-output retention, and human review.
+The general [Evaluating a Test Process](evaluating-test-processes.html) method and [repository-level evaluation package](https://github.com/GSA/baselinealignment/tree/main/evaluations){: .usa-link .usa-link--external} apply to any combination of manual procedures, tools, assistive technologies, scripts, organizational subprocesses, and SI capabilities. The collection adds an [SI profile](https://github.com/GSA/baselinealignment/blob/main/accessibility-si/evaluations/ai-si-profile.md){: .usa-link .usa-link--external} covering models and instructions, tool capabilities and permissions, expected-result isolation, variability, original-output retention, and human review.
 
 ## Choose resources for a task
 
@@ -36,11 +38,11 @@ For any task:
 
 Loading a skill does not automatically load the separate starter or development instructions. Confirm which resources are actually available in the working environment.
 
-## Evaluate an AI/SI-enabled test process
+## Evaluate an SI-enabled test process
 
 First use the general [test process evaluation framework](evaluating-test-processes.html) to define the process, select cases, preserve independent execution, compare frozen results, investigate discrepancies, and report coverage.
 
-For an AI/SI-enabled process, also record:
+For an SI-enabled process, also record:
 
 * Collection, Framework, and Baseline versions.
 * Agent and model names and versions.
@@ -50,7 +52,7 @@ For an AI/SI-enabled process, also record:
 * Variability controls, rerun policy, and retention of the original output.
 * Checks that the system cannot execute and those requiring qualified human review.
 
-Use the collection's [AI/SI-tailored evaluation workflow](https://github.com/GSA/baselinealignment/blob/main/accessibility-si/workflows/validate-against-framework.md){: .usa-link .usa-link--external} and [AI/SI profile](https://github.com/GSA/baselinealignment/blob/main/accessibility-si/evaluations/ai-si-profile.md){: .usa-link .usa-link--external} with the general [case manifest](https://github.com/GSA/baselinealignment/blob/main/evaluations/test-manifest.yaml){: .usa-link .usa-link--external}, [coverage inventory](https://github.com/GSA/baselinealignment/blob/main/evaluations/coverage.md){: .usa-link .usa-link--external}, and [structured result template](https://github.com/GSA/baselinealignment/blob/main/evaluations/result-template.json){: .usa-link .usa-link--external}.
+Use the collection's [SI-tailored evaluation workflow](https://github.com/GSA/baselinealignment/blob/main/accessibility-si/workflows/validate-against-framework.md){: .usa-link .usa-link--external} and [SI profile](https://github.com/GSA/baselinealignment/blob/main/accessibility-si/evaluations/ai-si-profile.md){: .usa-link .usa-link--external} with the general [case manifest](https://github.com/GSA/baselinealignment/blob/main/evaluations/test-manifest.yaml){: .usa-link .usa-link--external}, [coverage inventory](https://github.com/GSA/baselinealignment/blob/main/evaluations/coverage.md){: .usa-link .usa-link--external}, and [structured result template](https://github.com/GSA/baselinealignment/blob/main/evaluations/result-template.json){: .usa-link .usa-link--external}.
 
 An individual skill or copied collection does not contain the full Framework case corpus. Use a source checkout containing the referenced case records and samples. Keep evaluator expectations separately controlled; access to a public repository or published site can expose answers even when files are excluded from a site build.
 
@@ -70,7 +72,7 @@ See [Packaging and integrating the resources](https://github.com/GSA/baselineali
 | [Workflows](https://github.com/GSA/baselinealignment/tree/main/accessibility-si/workflows){: .usa-link .usa-link--external} | Creation, testing, remediation, manual testing, and process-evaluation steps. |
 | [Mappings](https://github.com/GSA/baselinealignment/tree/main/accessibility-si/mappings){: .usa-link .usa-link--external} | Structured WCAG, Web Baseline, and document Baseline relationships and provenance. |
 | [General evaluations](https://github.com/GSA/baselinealignment/tree/main/evaluations){: .usa-link .usa-link--external} | Canonical case inventory, coverage, process-neutral schema and template, controlled expectations, and publication policy. |
-| [AI/SI evaluation profile](https://github.com/GSA/baselinealignment/tree/main/accessibility-si/evaluations){: .usa-link .usa-link--external} | AI/SI-specific controls and retained version 0.2 compatibility schema and template. |
+| [SI evaluation profile](https://github.com/GSA/baselinealignment/tree/main/accessibility-si/evaluations){: .usa-link .usa-link--external} | SI-specific controls and retained version 0.2 compatibility schema and template. |
 | [Scripts](https://github.com/GSA/baselinealignment/tree/main/accessibility-si/scripts){: .usa-link .usa-link--external} | Optional generation, validation, inventory, and packaging utilities. |
 
 ## Scope and limitations
